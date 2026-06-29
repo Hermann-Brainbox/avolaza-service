@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - AVOLAZA Service</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .contact-header { padding: 140px 8% 40px; text-align: center; background: #f8fafc; }
+        .contact-header h1 { font-size: 38px; color: var(--tech-dark); }
+        .contact-layout { padding: 60px 8% 100px; display: flex; gap: 60px; max-width: 1200px; margin: 0 auto; }
+        .contact-info-side { width: 40%; }
+        .contact-info-side h2 { text-align: left; font-size: 24px; margin-bottom: 20px; color: var(--tech-dark); }
+        .info-item { margin-bottom: 24px; }
+        .info-item h4 { color: var(--primary-red); font-size: 16px; margin-bottom: 4px; }
+        .info-item p { color: var(--text-light); font-size: 15px; }
+        .contact-form-side { width: 60%; }
+        /* Réutilisation propre du style de formulaire déjà défini dans le CSS global */
+        .contact-form-side form { display: flex; flex-direction: column; gap: 20px; }
+        @media(max-width: 900px) { .contact-layout { flex-direction: column; gap: 40px; } .contact-info-side, .contact-form-side { width: 100%; } }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo"><a href="../index.html"><img src="../assets/images/logo.jpg" alt="AVOLAZA Service"></a></div>
+    <ul class="menu nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Nos Services</a></li>
+        <li><a href="realisations.html">Réalisations</a></li>
+        <li><a href="contact.html" style="color: var(--primary-red);">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn nav-btn">Demander un devis</a>
+</header>
+
+<section class="contact-header">
+    <h1>Contactez-nous</h1>
+    <p>Une question ? Un projet en tête ? Notre équipe réactive vous répond sous 24h.</p>
+</section>
+
+<section class="contact-layout">
+    <div class="contact-info-side">
+        <h2>Nos Coordonnées</h2>
+        <div class="info-item">
+            <h4>Téléphone & WhatsApp</h4>
+            <p>📞 +261 38 14 541 42</p>
+        </div>
+        <div class="info-item">
+            <h4>Adresse e-mail</h4>
+            <p>📧 contact@avolaza.com</p>
+        </div>
+        <div class="info-item">
+            <h4>Horaires d'ouverture</h4>
+            <p>Lundi au Vendredi : 8h00 - 17h00<br>Samedi : 8h00 - 12h00</p>
+        </div>
+    </div>
+
+    <div class="contact-form-side">
+        <!-- Remplacez le lien d'action par votre identifiant Formspree comme fait précédemment -->
+        <form class="contact-form" action="https://formspree.io/f/votre_identifiant" method="POST">
+            <input type="text" name="nom" placeholder="Votre nom" required>
+            <input type="email" name="email" placeholder="Votre email" required>
+            <input type="text" name="sujet" placeholder="Sujet de votre message">
+            <textarea name="message" rows="6" placeholder="Décrivez votre projet..." required></textarea>
+            <button type="submit">Envoyer le message</button>
+        </form>
+    </div>
+</section>
+
+<footer class="footer"><div class="footer-bottom"><p>© 2026 AVOLAZA Service. Tous droits réservés.</p></div></footer>
+</body>
+</html>

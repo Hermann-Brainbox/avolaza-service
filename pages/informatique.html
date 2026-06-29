@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Informatique & Digital - AVOLAZA Service</title>
+    <!-- On remonte d'un dossier pour charger le style.css global -->
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        /* Styles spécifiques pour la mise en page du détail */
+        .service-detail-container {
+            padding: 140px 8% 80px 8%;
+            display: flex;
+            gap: 60px;
+            align-items: center;
+        }
+        .service-detail-text { width: 50%; }
+        .service-detail-text h1 { font-size: 42px; color: var(--tech-dark); margin-bottom: 20px; }
+        .service-detail-text h2 { color: var(--primary-red); font-size: 22px; margin-bottom: 20px; }
+        .service-detail-text p { color: var(--text-light); margin-bottom: 24px; font-size: 16px; }
+        .service-detail-text ul { list-style-position: inside; margin-bottom: 30px; }
+        .service-detail-text li { margin-bottom: 12px; color: var(--text-dark); }
+        .service-detail-image { width: 50%; }
+        .service-detail-image img { width: 100%; max-width: 550px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        
+        @media(max-width: 968px){
+            .service-detail-container { flex-direction: column-reverse; text-align: center; padding-top: 120px; }
+            .service-detail-text, .service-detail-image { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- BARRE DE NAVIGATION (Adaptée pour le dossier /pages) -->
+<header class="navbar">
+    <div class="logo">
+        <!-- On remonte pour trouver les images -->
+        <img src="../assets/images/logo.jpg" alt="AVOLAZA Service">
+    </div>
+    <ul class="menu nav-links">
+        <!-- Liens pointant vers la page d'accueil et ses ancres -->
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../index.html#pourquoi">À propos</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#realisations">Réalisations</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <a href="../index.html#contact" class="btn nav-btn">Demander un devis</a>
+</header>
+
+<!-- CONTENU DU SERVICE -->
+<section class="service-detail-container">
+    <div class="service-detail-text">
+        <h1>Informatique & Digital</h1>
+        <h2>Des solutions numériques performantes et sécurisées.</h2>
+        <p>
+            Chez AVOLAZA Service, nous comprenons que l'informatique est le cœur de votre activité. 
+            Que vous soyez un particulier ou une entreprise, nous mettons notre expertise à votre disposition 
+            pour garantir la continuité et l'optimisation de vos outils numériques.
+        </p>
+        
+        <ul>
+            <li><strong>Administration système et réseau :</strong> Conception, installation et sécurisation de vos infrastructures réseaux.</li>
+            <li><strong>Maintenance informatique :</strong> Dépannage rapide, optimisation de matériel et protection contre les menaces.</li>
+            <li><strong>Développement web/mobile :</strong> Création de sites internet vitrines, dynamiques et d'applications sur-mesure.</li>
+            <li><strong>Cours informatique :</strong> Formations adaptées pour maîtriser les outils numériques essentiels.</li>
+        </ul>
+
+        <a href="../index.html#contact" class="btn">Discuter de votre projet</a>
+    </div>
+
+    <div class="service-detail-image">
+        <img src="../assets/images/informatique.jpg" alt="Service Informatique AVOLAZA">
+    </div>
+</section>
+
+<!-- PIED DE PAGE -->
+<footer class="footer">
+    <div class="footer-bottom">
+        <p>© 2026 AVOLAZA Service. Tous droits réservés.</p>
+    </div>
+</footer>
+
+</body>
+</html>

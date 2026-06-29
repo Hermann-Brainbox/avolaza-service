@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro-Développement - AVOLAZA Service</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .service-detail-container { padding: 140px 8% 80px 8%; display: flex; gap: 60px; align-items: center; }
+        .service-detail-text { width: 50%; }
+        .service-detail-text h1 { font-size: 42px; color: var(--tech-dark); margin-bottom: 20px; }
+        .service-detail-text h2 { color: var(--primary-red); font-size: 22px; margin-bottom: 20px; }
+        .service-detail-text p { color: var(--text-light); margin-bottom: 24px; font-size: 16px; }
+        .service-detail-text ul { list-style-position: inside; margin-bottom: 30px; }
+        .service-detail-text li { margin-bottom: 12px; color: var(--text-dark); }
+        .service-detail-image { width: 50%; }
+        .service-detail-image img { width: 100%; max-width: 550px; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        @media(max-width: 968px){ .service-detail-container { flex-direction: column-reverse; text-align: center; padding-top: 120px; } .service-detail-text, .service-detail-image { width: 100%; } }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo"><img src="../assets/images/logo.jpg" alt="AVOLAZA Service"></div>
+    <ul class="menu nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="../index.html#pourquoi">À propos</a></li>
+        <li><a href="../index.html#services">Services</a></li>
+        <li><a href="../index.html#realisations">Réalisations</a></li>
+        <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <a href="../index.html#contact" class="btn nav-btn">Demander un devis</a>
+</header>
+
+<section class="service-detail-container">
+    <div class="service-detail-text">
+        <h1>Agro-Développement</h1>
+        <h2>Innover et optimiser pour une agriculture performante.</h2>
+        <p>
+            AVOLAZA Service s'engage aux côtés des producteurs et investisseurs pour moderniser les exploitations agricoles. Nous apportons des solutions techniques et stratégiques pour maximiser vos rendements tout en respectant l'environnement.
+        </p>
+        <ul>
+            <li><strong>Conseil agricole :</strong> Choix des cultures, gestion des sols et mise en place de calendriers culturaux performants.</li>
+            <li><strong>Production & Gestion d'exploitation :</strong> Suivi technique rigoureux sur le terrain pour améliorer la productivité de vos parcelles.</li>
+            <li><strong>Études de projets agro :</strong> Élaboration de business plans et d'analyses de faisabilité pour le lancement d'activités agro-pastorales.</li>
+            <li><strong>Valorisation des produits :</strong> Conseils en techniques de récolte, de stockage et d'acheminement vers les marchés d'écoulement.</li>
+        </ul>
+        <a href="../index.html#contact" class="btn">Lancer votre projet agricole</a>
+    </div>
+    <div class="service-detail-image">
+        <img src="../assets/images/agro.jpg" alt="Service Agro AVOLAZA">
+    </div>
+</section>
+
+<footer class="footer"><div class="footer-bottom"><p>© 2026 AVOLAZA Service. Tous droits réservés.</p></div></footer>
+</body>
+</html>

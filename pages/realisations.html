@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nos Réalisations - AVOLAZA Service</title>
+    <link rel="stylesheet" href="../style.css">
+    <style>
+        .portfolio-header { padding: 140px 8% 40px; text-align: center; background: #f8fafc; }
+        .portfolio-header h1 { font-size: 38px; color: var(--tech-dark); }
+        .portfolio-grid { padding: 60px 8% 100px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 30px; }
+        .portfolio-item { background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        .portfolio-item img { width: 100%; height: 220px; object-fit: cover; }
+        .portfolio-info { padding: 20px; }
+        .portfolio-info span { color: var(--primary-red); font-size: 13px; font-weight: 600; text-transform: uppercase; }
+        .portfolio-info h3 { font-size: 18px; margin: 8px 0; color: var(--tech-dark); }
+        @media(max-width: 968px) { .portfolio-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media(max-width: 600px) { .portfolio-grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo"><a href="../index.html"><img src="../assets/images/logo.jpg" alt="AVOLAZA Service"></a></div>
+    <ul class="menu nav-links">
+        <li><a href="../index.html">Accueil</a></li>
+        <li><a href="apropos.html">À propos</a></li>
+        <li><a href="services.html">Nos Services</a></li>
+        <li><a href="realisations.html" style="color: var(--primary-red);">Réalisations</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="contact.html" class="btn nav-btn">Demander un devis</a>
+</header>
+
+<section class="portfolio-header">
+    <h1>Nos Réalisations</h1>
+    <p>Découvrez les projets récents menés à bien par nos équipes sur le terrain.</p>
+</section>
+
+<section class="portfolio-grid">
+    <div class="portfolio-item">
+        <img src="../assets/images/informatique.jpg" alt="Projet Réseau">
+        <div class="portfolio-info">
+            <span>Informatique</span>
+            <h3>Déploiement d'un réseau d'entreprise</h3>
+        </div>
+    </div>
+    <div class="portfolio-item">
+        <img src="../assets/images/btp.jpg" alt="Chantier de construction">
+        <div class="portfolio-info">
+            <span>BTP</span>
+            <h3>Suivi de chantier résidentiel complet</h3>
+        </div>
+    </div>
+    <div class="portfolio-item">
+        <img src="../assets/images/topographie.jpg" alt="Levé topographique">
+        <div class="portfolio-info">
+            <span>Topographie</span>
+            <h3>Bornage et levé d'un terrain de 5 Hectares</h3>
+        </div>
+    </div>
+    <div class="portfolio-item">
+        <img src="../assets/images/agro.jpg" alt="Culture">
+        <div class="portfolio-info">
+            <span>Agro-Développement</span>
+            <h3>Plan d'optimisation d'une culture maraîchère</h3>
+        </div>
+    </div>
+</section>
+
+<footer class="footer"><div class="footer-bottom"><p>© 2026 AVOLAZA Service. Tous droits réservés.</p></div></footer>
+</body>
+</html>
